@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Candidate Details</title>
+</head>
+
+<body>
+
+<h2>Candidate Details</h2>
+
+<p><b>Name:</b> {{ user[0] }}</p>
+<p><b>Email:</b> {{ user[1] }}</p>
+
+{% if resume %}
+<p><b>Resume File:</b> {{ resume[0] }}</p>
+<p><b>Skills:</b> {{ resume[1] }}</p>
+{% else %}
+<p>No resume uploaded</p>
+{% endif %}
+
+</body>
+</html>

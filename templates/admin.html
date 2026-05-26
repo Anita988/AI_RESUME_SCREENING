@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            display: flex;
+            background: #eef2f7;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 230px;
+            height: 100vh;
+            background: #2c3e50;
+            color: white;
+            position: fixed;
+            padding-top: 20px;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 15px;
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .sidebar a:hover {
+            background: #4ca1af;
+            padding-left: 20px;
+        }
+
+        /* Main */
+        .main {
+            margin-left: 230px;
+            width: 100%;
+        }
+
+        /* Topbar */
+        .topbar {
+            background: white;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .topbar h3 {
+            color: #2c3e50;
+        }
+
+        .topbar span {
+            font-weight: bold;
+            color: #555;
+        }
+
+        /* Content */
+        .content {
+            padding: 25px;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 200px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h4 {
+            margin-bottom: 10px;
+            color: #777;
+        }
+
+        .card p {
+            font-size: 30px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .icon {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>Admin Panel</h2>
+
+    <a href="/profile">👤 Profile</a>
+    <a href="/manageuser">👥  Users</a>
+    <a href="/addjobs">💼 Add Jobs</a>
+    <a href="/addjobs">💼 view  Jobs</a>
+    <a href="/viewapplication">📄 Applications</a>
+    <a href="/logout">🚪 Logout</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+    <!-- Topbar -->
+    <div class="topbar">
+        <h3>Dashboard</h3>
+        <span>Welcome Admin</span>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+
+       <div class="cards">
+
+    <div class="card">
+        <div class="icon">👥</div>
+        <h4>Total Users</h4>
+        <p> {{ total_users }}</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">💼</div>
+        <h4>Total Jobs</h4>
+        <p>{{ total_jobs }}</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">📄</div>
+        <h4>Total Applications</h4>
+        <p>{{ total_applications }}</p>
+    </div>
+
+</div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+CREATE TABLE users(
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100),
+email VARCHAR(100),
+password VARCHAR(100),
+role ENUM('admin','company','student')
+);
+
+CREATE TABLE jobs(
+id INT AUTO_INCREMENT PRIMARY KEY,
+company_id INT,
+title VARCHAR(200),
+description TEXT,
+skills TEXT
+);
+
+CREATE TABLE resumes(
+id INT AUTO_INCREMENT PRIMARY KEY,
+student_id INT,
+filename VARCHAR(200),
+skills TEXT
+);
+
+CREATE TABLE job_matches(
+id INT AUTO_INCREMENT PRIMARY KEY,
+student_id INT,
+job_id INT,
+score FLOAT
+);
+
+pip install flask pymysql scikit-learn docx2txt PyPDF2

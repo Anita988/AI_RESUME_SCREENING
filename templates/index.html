@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Screening System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(120deg, #1f4037, #99f2c8);
+            color: #333;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 60px;
+            background: rgba(0,0,0,0.6);
+            color: white;
+        }
+
+        .navbar h1 {
+            font-size: 22px;
+        }
+
+        .nav-links a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero-box {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            width: 420px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .hero-box h2 {
+            margin-bottom: 15px;
+            color: #1f4037;
+        }
+
+        .hero-box p {
+            font-size: 14px;
+            margin-bottom: 25px;
+            color: #555;
+        }
+
+        /* BUTTONS */
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .admin-btn {
+            background: #1f4037;
+            color: white;
+        }
+
+        .admin-btn:hover {
+            background: #132823;
+        }
+
+        .user-btn {
+            background: #4ca1af;
+            color: white;
+        }
+
+        .user-btn:hover {
+            background: #2f7c88;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h1>AI Resume Screening</h1>
+    <div class="nav-links">
+        <a href="/index">Home</a>
+        <a href="/user_login">User</a>
+        <a href="/admin_login">Admin</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-box">
+        <h2>Smart Resume Screening</h2>
+        <p>
+            Our AI-powered system helps companies filter resumes quickly and efficiently.
+            Save time and hire the best talent with intelligent screening.
+        </p>
+
+        <a href="/registration" class="btn admin-btn">Register</a>
+        <a href="/login_page" class="btn user-btn">Login</a>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 AI Resume Screening System | Developed by You
+</div>
+
+</body>
+</html>

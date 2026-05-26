@@ -1,0 +1,56 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Introduction
+The Student Attendance Management System is a software application designed to manage and
+track student attendance in an efficient and automated way. Traditionally, attendance is recorded
+manually using registers, which can be time-consuming and error-prone. The system replaces
+manual methods with a digital solution, allowing teachers to record and manage attendance easily
+while improving accuracy and saving time.
+Problem Statement
+Manual attendance systems are time-consuming, prone to errors, difficult to maintain, and risk data
+loss. This project solves these problems by providing a digital system that automates attendance
+tracking and improves accuracy.
+Objectives of the Project
+• To develop a Student Attendance Management System
+• To maintain attendance records digitally
+• To reduce manual work
+• To improve accuracy
+• To generate reports easily
+• To provide a user-friendly interface
+Scope of the Project
+Used in schools, colleges, and institutions for recording attendance, storing student data, and
+generating reports. Limited to institutional use and requires basic computer knowledge.
+Methodology
+1. Requirement Analysis
+2. System Design
+3. Coding
+4. Testing
+5. Implementation
+ System Requirements
+Hardware: Computer, 4GB RAM, Hard Disk
+Software: Windows 10, HTML, CSS, JavaScript, Python/Java, MySQL
+System Design
+Includes Flowchart, ER Diagram, Use Case Diagram, and Architecture Diagram.
+ Expected Outcome
+Stores records digitally, reduces manual work, improves efficiency, and generates reports easily.
+Conclusion
+The system automates attendance management, reduces errors, saves time, and improves data
+handling in educational institutions.
+ER Diagram 
+ 
